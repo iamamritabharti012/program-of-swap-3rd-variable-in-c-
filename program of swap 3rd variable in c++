@@ -1,0 +1,23 @@
+#include<iostream>
+using namespace std;
+class swapping
+{
+	public:
+		int num1, num2;
+		void printswap()
+		{
+			cout<<"enter the fisrt number:";
+			cin>>num1;
+			cout<<"enter the second number:";
+			cin>>num2;
+			num1=num1+num2;
+			num2=num1-num2;
+			cout<<"after swapping the num1 and num2 is:"<<num1<<"  "<<num2;
+		}
+};
+int main()
+{
+	swapping s;
+	s.printswap();
+	return 0;
+}
